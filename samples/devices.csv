@@ -1,0 +1,8 @@
+device_name,primary_user,platform,compliance_state,last_sync_date,os_version,ownership
+LAP-AROHA-01,aroha.ngata@example.co.nz,Windows,compliant,2026-12-22,11 23H2,corporate
+LAP-BEN-01,ben.carter@example.co.nz,macOS,compliant,2026-12-21,14.2,corporate
+LAP-PRIYA-01,priya.patel@example.co.nz,Windows,noncompliant,2026-12-10,10 22H2,corporate
+LAP-JACK-01,jack.thompson@example.co.nz,Windows,noncompliant,2026-08-01,10 21H2,corporate
+PHN-EMMA-01,emma.davis@example.co.nz,iOS,compliant,2026-12-23,17.2,personal
+LAP-MIA-01,mia.chen@example.co.nz,Windows,unknown,2026-03-10,11 22H2,corporate
+LAP-SOFIA-01,sofia.rossi@example.co.nz,Windows,compliant,2026-12-19,11 23H2,corporate

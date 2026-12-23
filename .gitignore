@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Generated reports and logs (may contain real tenant data)
+*.log
+offboarding-log.json
+stale-users.csv
+licenses-export.csv
+devices-export.csv
+report.md
+report.json
+
+# Local exports from a real tenant - never commit these
+exports/
+*-export.csv
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

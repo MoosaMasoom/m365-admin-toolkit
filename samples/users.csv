@@ -1,0 +1,11 @@
+display_name,upn,account_enabled,last_sign_in_date,created_date,department,assigned_licenses,manager
+Aroha Ngata,aroha.ngata@example.co.nz,true,2026-12-22,2024-02-12,Operations,Microsoft 365 Business Premium,Sam Wiremu
+Ben Carter,ben.carter@example.co.nz,true,2026-12-20,2023-08-01,Finance,Microsoft 365 Business Standard,Sam Wiremu
+Priya Patel,priya.patel@example.co.nz,true,2026-09-01,2022-05-16,Finance,Microsoft 365 Business Premium,Sam Wiremu
+Jack Thompson,jack.thompson@example.co.nz,true,2026-06-15,2021-11-03,Sales,Microsoft 365 Business Standard;Power BI Pro,Sam Wiremu
+Mia Chen,mia.chen@example.co.nz,false,2026-03-10,2020-07-20,Sales,Microsoft 365 Business Premium;Power BI Pro,Sam Wiremu
+Liam O'Brien,liam.obrien@example.co.nz,false,2025-12-01,2019-04-08,Operations,Microsoft 365 Business Standard,Sam Wiremu
+Sofia Rossi,sofia.rossi@example.co.nz,true,,2026-12-18,Operations,Microsoft 365 Business Standard,Sam Wiremu
+Noah Williams,noah.williams@example.co.nz,true,,2026-08-01,Sales,Microsoft 365 Business Standard,Sam Wiremu
+Emma Davis,emma.davis@example.co.nz,true,2026-12-23,2025-01-13,People & Culture,Microsoft 365 Business Premium,Sam Wiremu
+Oliver Smith,oliver.smith@example.co.nz,true,2026-11-30,2024-09-02,Finance,,Sam Wiremu
